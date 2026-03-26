@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Selector corregido */
+#formulario-registro {
+  width: 300px;
+  background: #fff;
+  padding: 20px;
+  margin: 50px auto;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px; /* propiedad correcta */
+  border: 1px solid #ccc;
+}
+
+#btn-registrar {
+  margin-top: 20px;
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer; /* corregido */
+}
+
+#btn-registrar:hover {
+  background-color: darkgreen;
+}
+
+#lista-usuarios {
+  width: 300px;
+  margin: 20px auto;
+}
+
+/* Tarjeta */
+.card {
+  background: white;
+  padding: 10px;
+  margin-top: 10px;
+  border-left: 5px solid green;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+}
